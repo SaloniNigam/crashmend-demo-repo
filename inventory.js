@@ -1,11 +1,11 @@
 function getItemPrice(items, index) {
-    return items[index].price;
+    return items[index]?.price ?? 0;
 }
 
 function calculateTotal(items) {
     let total = 0;
     for (let i = 0; i < items.length; i++) {
-        total += getItemPrice(items, i + 1);
+        total += getItemPrice(items, i);
     }
     return total;
 }
