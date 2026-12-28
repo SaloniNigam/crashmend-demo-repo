@@ -1,5 +1,5 @@
 function validateUser(user) {
-    return user.name.toUpperCase();
+    return user?.name?.toUpperCase();
 }
 
 function processUsers(users) {
